@@ -425,3 +425,6 @@ body:has(dialog[open]){overflow:hidden}
 .note-inset{position:absolute;right:5%;bottom:6%;display:block;width:24%;max-width:146px;aspect-ratio:4/5;background:var(--paper);border:4px solid var(--paper);box-shadow:0 2px 8px #20182030}
 .note-inset img{position:static;object-position:center}
 .noscript-nav{display:flex;gap:20px;justify-content:center;padding:8px 14px;background:var(--citron);color:var(--plum);font-size:14px}
+
+.foot-contact{margin-top:16px;font-style:normal;font-size:12px;line-height:1.6;color:#e4cfd6}.foot-contact strong{color:#fff2f5;font-weight:650}.foot-contact a{color:#fff2f5}
+.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.contact-details address{font-style:normal}@media (max-width:640px){.contact-details{grid-template-columns:1fr}}
